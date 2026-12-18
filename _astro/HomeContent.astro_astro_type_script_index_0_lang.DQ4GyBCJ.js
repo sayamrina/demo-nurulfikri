@@ -1,0 +1,1 @@
+import{c as e,i as t,n}from"./store.CSuUlYHc.js";import{t as r}from"./berita-card.pPIPMiHT.js";var i=document.getElementById(`home-berita`);i&&e()&&n()&&(i.innerHTML=t().slice(0,3).map(e=>r(e,`/demo-nurulfikri/`)).join(``));
